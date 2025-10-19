@@ -1,6 +1,15 @@
 #include <cstdio>
 
+#ifdef _WIN32
 #include <Windows.h>
+#endif
+
+static void EnableAnsiColors()
+{
+#ifdef _WIN32
+    
+#endif
+}
 
 int main()
 {
@@ -22,5 +31,7 @@ int main()
         return GetLastError();
     }
 
-    std::printf("\x1b[31mHello RED world.");
+    std::printf("\x1b[31mHello RED world.\x1b[0m\n");
+
+    return 0;
 }

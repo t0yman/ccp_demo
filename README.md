@@ -5,7 +5,7 @@ A tiny C++ starter project. Prints a greeting.
 ## Build
 
 ```bash
-g++ -std-c++11 main.cpp -o red_hello
+g++ -std=c++11 main.cpp -o red_hello
 ```
 
 ## Run
